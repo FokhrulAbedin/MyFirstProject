@@ -1,0 +1,71 @@
+form {
+  width: 700px;
+  background-color: rgba(30, 186, 100, 0.713);
+  padding: 50px;
+  margin: auto;
+ }
+ form label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+} 
+form span {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+form .name, form .email, form .city {
+  display: flex;
+}
+form .name input {
+  border: 2px solid black;
+  border-radius: 10px;
+  width: 214px;
+  height: 26px;
+  margin-right: 10px;
+}
+form .email input {
+  border: 2px solid black;
+  border-radius: 10px;
+  width: 330px;
+  height: 26px;
+  margin-right: 10px;
+}
+.address input{
+  width: 680px;
+  border: 2px solid black;
+  border-radius: 10px;
+  height: 26px;
+}
+form .city input {
+  width: 330px;
+  border: 2px solid black;
+  border-radius: 10px;
+  height: 26px;
+  margin-right: 10px;
+}
+form textarea {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+form .mybutton {
+  display: flex;
+  justify-content: center;
+}
+form .mybutton button {
+  padding: 8px 30px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 20px;
+  background-color: green;
+  color: white;
+  font-size: 16px;
+}
+.message label {
+  width: 680px;
+} 
